@@ -35,6 +35,18 @@ Skills should follow the [Claude Agent SDK skill guidelines](https://docs.anthro
 3. Include examples and clear usage instructions
 4. Test skills thoroughly before adding to repository
 
+### Making a skill available on this machine
+
+Create the skill here in `~/projects/agent-skills/<name>/`, then link it:
+
+```
+skilldozer --link ~/projects/agent-skills/<name>
+```
+
+That is the only step. It symlinks into `~/.local/share/skilldozer/skills/`
+(on demand). Do NOT symlink into `~/.pi/agent/skills/` — that directory
+loads into every Pi agent session.
+
 ## Installation
 
 To use these skills with Claude Code:
