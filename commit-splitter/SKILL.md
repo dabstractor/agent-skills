@@ -99,6 +99,12 @@ Run scripts relative to this skill directory:
 
 ## Notes
 
+- Paired with **branch-flattener**, which produces the lump this skill splits
+  (flatten the feature branch → docs out → rebase → gate → `reset --soft`).
+  When the lump came from a squash, cite it in each body in the house style:
+  "Split from `<sha>` (full gate: …). Imports only what the trunk and the
+  earlier split commits provide."
+
 - The script refuses an empty index and unmerged entries, and never runs hooks
   itself; it only decides when to pass `--no-verify`.
 - `--no-verify-all` skips the final commit's hooks too (only when asked).
